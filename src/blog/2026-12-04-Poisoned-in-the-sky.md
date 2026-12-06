@@ -5,6 +5,9 @@ tags: ['Fiction']
 author: Tom Fishwick
 last_modified_at: 2026-12-06
 excerpt: Murder in the sky.
+in_reply_to:
+  url: https://sarajaksa.eu/2026/11/indieweb-fiction-carnival-november-2026-call-for-submission-cosy-murder/
+  text: IWFC Cosy Murder
 ---
 
 Clouds drifted by, far below the grand windows.
