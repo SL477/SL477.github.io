@@ -1,8 +1,15 @@
 ---
 layout: ../layouts/page.astro
 title: Changelog
-last_modified_at: 2026-11-22
+last_modified_at: 2026-12-19
 ---
+
+## 2026-12-19
+
+### Modified
+
+- Went behind Cloudflare
+- Updated Head to add Micropub support
 
 ## 2026-11-22
 
