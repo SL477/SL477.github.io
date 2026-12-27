@@ -1,15 +1,12 @@
 ---
 title: "A Sandwich Questionnaire"
-last_modified_at: 2026-12-19T20:18:26.499Z
+last_modified_at: 2026-12-27T12:18:44.973Z
 author: "Thomas Fishwick"
 tags: ["Meta"]
 description: "How Many Sandwiches Do You Eat Per Week?"
-in_reply_to:
-  url: https://zacharykai.net/notes/sandwiches
-  text: Zachary Kai Sandwich Questionnaire
 ---
 
-How Many Sandwiches Do You Eat Per Week?
+## How Many Sandwiches Do You Eat Per Week?
 Five generally.
 
 ## When Do You Eat Sandwiches?
