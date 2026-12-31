@@ -34,15 +34,15 @@
   },
   "homepage": "https://github.com/SL477/SL477.github.io#readme",
   "dependencies": {
-    "@astrojs/react": "^7.1.10",
+    "@astrojs/react": "^7.1.12",
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
     "@astrojs/vue": "^7.1.7",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "astro": "^7.5.2",
+    "astro": "^7.5.7",
     "d3": "^7.9.2",
-    "markdown-it": "^15.1.1",
+    "markdown-it": "^15.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "sanitize-html": "^2.19.0",
@@ -58,7 +58,7 @@
     "pagefind": "^1.6.0",
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
-    "stylelint": "^18.2.0",
+    "stylelint": "^18.3.0",
     "stylelint-config-standard": "^41.1.0"
   }
 }
